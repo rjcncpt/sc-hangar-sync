@@ -103,6 +103,8 @@ Writes `dist/sc-hangar-sync-<version>.zip`, one package for all three browsers.
 
 ## Credits
 
+Works alongside the [Star Citizen Hangar Extension](https://chromewebstore.google.com/detail/star-citizen-hangar-exten/jeoidbfcbdplammndhpflojejmpkjcfm) by **AlyxOne** (MIT License).
+
 The class names of the RSI pledge page follow the documentation in
 [HangarXPLOR](https://github.com/dolkensp/HangarXPLOR) by Peter Dolkens (MIT). No code was taken from it.
 
