@@ -1,0 +1,140 @@
+{
+  "extName": {
+    "message": "SC Hangar Sync"
+  },
+  "extDesc": {
+    "message": "Reads your Star Citizen hangar on the RSI site and sends it to a program on your computer (127.0.0.1)."
+  },
+  "senden": {
+    "message": "Send hangar"
+  },
+  "dateiSpeichern": {
+    "message": "Save as file"
+  },
+  "dateiGespeichert": {
+    "message": "Saved. Choose “Fetch data” in the program."
+  },
+  "statusSeite": {
+    "message": "Page $1 … ($2 pledges)"
+  },
+  "statusSenden": {
+    "message": "Sending $1 pledges …"
+  },
+  "gesendet": {
+    "message": "Sent: $1 pledges."
+  },
+  "nichtGekoppelt": {
+    "message": "Not paired yet: paste the pairing code from the app here"
+  },
+  "fehler_seite": {
+    "message": "Hangar page not readable. Are you signed in at RSI?"
+  },
+  "fehler_leer": {
+    "message": "The hangar is empty."
+  },
+  "fehler_http": {
+    "message": "RSI is not answering. Please try again later."
+  },
+  "fehler_unbekannt": {
+    "message": "Unexpected error."
+  },
+  "fehler_netz": {
+    "message": "Program not reachable. Is it running, with direct import turned on?"
+  },
+  "fehler_code": {
+    "message": "The pairing code does not match (any more). Paste a new code from the program into the extension popup."
+  },
+  "fehler_format": {
+    "message": "The program refused the data."
+  },
+  "fehler_gross": {
+    "message": "The hangar is too large for the program."
+  },
+  "fehler_gesperrt": {
+    "message": "Too many wrong codes. Please wait a minute."
+  },
+  "fehler_bereit": {
+    "message": "The program cannot accept data right now. Please check it."
+  },
+  "fehler_nichtGekoppelt": {
+    "message": "Not paired yet: paste the pairing code into the extension popup."
+  },
+  "fehler_codeForm": {
+    "message": "The code is not of the form HANGAR1-<port>-<64 characters>."
+  },
+  "optionenIntro": {
+    "message": "Paste the pairing code of the program\nthat should receive your hangar."
+  },
+  "code": {
+    "message": "Pairing code"
+  },
+  "speichern": {
+    "message": "Save"
+  },
+  "pruefen": {
+    "message": "Test connection"
+  },
+  "trennen": {
+    "message": "Unpair"
+  },
+  "automatisch": {
+    "message": "Send automatically"
+  },
+  "automatischDesc": {
+    "message": "No open page needed while the program and the browser run and you are signed in at RSI. When “My Hangar” opens, at most once an hour."
+  },
+  "intervall": {
+    "message": "Interval"
+  },
+  "intervall1h": {
+    "message": "Every hour"
+  },
+  "intervall6h": {
+    "message": "Every 6 hours"
+  },
+  "intervall24h": {
+    "message": "Once a day"
+  },
+  "intervall7t": {
+    "message": "Once a week"
+  },
+  "datenschutz": {
+    "message": "Sends to 127.0.0.1 only. No analytics, no server."
+  },
+  "gekoppelt": {
+    "message": "Paired"
+  },
+  "gespeichert": {
+    "message": "Saved."
+  },
+  "pruefeLaeuft": {
+    "message": "Testing …"
+  },
+  "verbunden": {
+    "message": "Connected."
+  },
+  "getrennt": {
+    "message": "Unpaired."
+  },
+  "ort": {
+    "message": "Position on the RSI page"
+  },
+  "ortIcon": {
+    "message": "Bottom right"
+  },
+  "ortBox": {
+    "message": "Below the box"
+  },
+  "ortDesc": {
+    "message": "Without Hangar Extension: bottom right."
+  },
+  "nichtGekoppeltKurz": {
+    "message": "Not paired"
+  },
+  "portZeile": {
+    "message": "Port $1"
+  },
+  "zuletztGesendet": {
+    "message": "Last sent: $1 pledges"
+  }
+}

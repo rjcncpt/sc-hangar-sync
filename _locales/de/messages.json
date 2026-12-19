@@ -1,0 +1,140 @@
+{
+  "extName": {
+    "message": "SC Hangar Sync"
+  },
+  "extDesc": {
+    "message": "Liest deinen Star-Citizen-Hangar auf der RSI-Seite und schickt ihn an ein Programm auf deinem Rechner (127.0.0.1)."
+  },
+  "senden": {
+    "message": "Hangar senden"
+  },
+  "dateiSpeichern": {
+    "message": "Als Datei speichern"
+  },
+  "dateiGespeichert": {
+    "message": "Gespeichert. Im Programm „Daten holen“ wählen."
+  },
+  "statusSeite": {
+    "message": "Seite $1 … ($2 Pledges)"
+  },
+  "statusSenden": {
+    "message": "Sende $1 Pledges …"
+  },
+  "gesendet": {
+    "message": "Gesendet: $1 Pledges."
+  },
+  "nichtGekoppelt": {
+    "message": "Noch nicht gekoppelt: Kopplungscode aus der App hier einfügen"
+  },
+  "fehler_seite": {
+    "message": "Hangar-Seite nicht lesbar. Bist du bei RSI angemeldet?"
+  },
+  "fehler_leer": {
+    "message": "Der Hangar ist leer."
+  },
+  "fehler_http": {
+    "message": "RSI antwortet nicht. Bitte später noch einmal versuchen."
+  },
+  "fehler_unbekannt": {
+    "message": "Unerwarteter Fehler."
+  },
+  "fehler_netz": {
+    "message": "Programm nicht erreichbar. Läuft es, und ist der Direktempfang dort eingeschaltet?"
+  },
+  "fehler_code": {
+    "message": "Kopplungscode passt nicht (mehr). Neuen Code aus dem Programm im Popup der Erweiterung einfügen."
+  },
+  "fehler_format": {
+    "message": "Das Programm hat die Daten abgelehnt."
+  },
+  "fehler_gross": {
+    "message": "Der Hangar ist zu groß für das Programm."
+  },
+  "fehler_gesperrt": {
+    "message": "Zu viele falsche Codes. Bitte eine Minute warten."
+  },
+  "fehler_bereit": {
+    "message": "Das Programm kann gerade nichts annehmen. Bitte dort nachsehen."
+  },
+  "fehler_nichtGekoppelt": {
+    "message": "Noch nicht gekoppelt: Kopplungscode im Popup der Erweiterung einfügen."
+  },
+  "fehler_codeForm": {
+    "message": "Der Code hat nicht die Form HANGAR1-<Port>-<64 Zeichen>."
+  },
+  "optionenIntro": {
+    "message": "Kopplungscode aus dem Programm einfügen,\ndas deinen Hangar empfangen soll."
+  },
+  "code": {
+    "message": "Kopplungscode"
+  },
+  "speichern": {
+    "message": "Speichern"
+  },
+  "pruefen": {
+    "message": "Verbindung prüfen"
+  },
+  "trennen": {
+    "message": "Trennen"
+  },
+  "automatisch": {
+    "message": "Automatisch senden"
+  },
+  "automatischDesc": {
+    "message": "Ohne offene Seite, solange Programm und Browser laufen und du bei RSI angemeldet bist. Beim Öffnen von „My Hangar“ höchstens einmal pro Stunde."
+  },
+  "intervall": {
+    "message": "Intervall"
+  },
+  "intervall1h": {
+    "message": "Jede Stunde"
+  },
+  "intervall6h": {
+    "message": "Alle 6 Stunden"
+  },
+  "intervall24h": {
+    "message": "Einmal am Tag"
+  },
+  "intervall7t": {
+    "message": "Einmal pro Woche"
+  },
+  "datenschutz": {
+    "message": "Sendet nur an 127.0.0.1. Keine Analyse, kein Server."
+  },
+  "gekoppelt": {
+    "message": "Gekoppelt"
+  },
+  "gespeichert": {
+    "message": "Gespeichert."
+  },
+  "pruefeLaeuft": {
+    "message": "Prüfe …"
+  },
+  "verbunden": {
+    "message": "Verbindung steht."
+  },
+  "getrennt": {
+    "message": "Getrennt."
+  },
+  "ort": {
+    "message": "Position auf der RSI-Seite"
+  },
+  "ortIcon": {
+    "message": "Unten rechts"
+  },
+  "ortBox": {
+    "message": "Unter der Box"
+  },
+  "ortDesc": {
+    "message": "Ohne Hangar Extension: unten rechts."
+  },
+  "nichtGekoppeltKurz": {
+    "message": "Nicht gekoppelt"
+  },
+  "portZeile": {
+    "message": "Port $1"
+  },
+  "zuletztGesendet": {
+    "message": "Zuletzt gesendet: $1 Pledges"
+  }
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'">
+<title>SC Hangar Sync</title>
+<link rel="stylesheet" href="optionen.css">
+</head>
+<body>
+<header><svg viewBox="0 0 28.3 20" aria-hidden="true"><path fill-rule="evenodd" d="M10.2,7.9l-.9-1.2c0-.1-.1-.2-.3-.3-.3-.2-.7,0-.9.3-.1.2-.1.5,0,.7l1.8,3.9-6.8,2c-.1,0-.2,0-.3.2-.3.3-.3.7,0,.9.2.2.4.2.6.2l6.5-1.1c.5,1.6,2.3,3.3,4.4,3.3s3.9-1.7,4.4-3.3l6.5,1.1c.2,0,.5,0,.6-.2.3-.3.2-.7,0-.9,0,0-.2-.1-.3-.2l-6.9-2,1.8-3.9c.1-.2.1-.4,0-.7-.2-.3-.6-.4-.9-.3-.1,0-.2.1-.3.3l-.9,1.2h-8ZM10.7,8.6l1,1.3c.7-.4,1.6-.6,2.6-.6s1.8.2,2.6.6l1-1.3h-7ZM16.7,12.6c0,.2-.2.8-.8,1.4-.5.5-1.2.8-1.8.8s-1.2-.3-1.8-.8c-.6-.6-.8-1.2-.8-1.4s0-.4.5-.7c.5-.3,1.2-.6,2-.6s1.6.3,2,.6c.5.3.5.6.5.7Z"/><path d="M23.4,15.2c-.3.5-.1,1.1.3,1.4.5.3,1.1.1,1.4-.3.3-.5.1-1.1-.3-1.4-.5-.3-1.1-.1-1.4.3Z"/><path d="M4.7,16.5c.5-.3.6-.9.3-1.4-.3-.5-.9-.6-1.4-.3-.5.3-.6.9-.3,1.4.3.5.9.6,1.4.3Z"/><path fill-rule="evenodd" d="M.1,5.3c0-.8.5-1.5,1.2-1.8l3.3-1.4c6.1-2.6,13-2.6,19.1,0l3.3,1.4c.7.3,1.2,1,1.2,1.8v14.7H.1V5.3ZM26.2,5.3v12.7H2.1V5.3l3.3-1.4c5.6-2.4,11.9-2.4,17.5,0l3.3,1.4Z"/></svg><h1>SC Hangar Sync</h1></header>
+<section class="held offen" id="held">
+  <div class="ring"><svg viewBox="0 0 28.3 20" aria-hidden="true"><path fill-rule="evenodd" d="M10.2,7.9l-.9-1.2c0-.1-.1-.2-.3-.3-.3-.2-.7,0-.9.3-.1.2-.1.5,0,.7l1.8,3.9-6.8,2c-.1,0-.2,0-.3.2-.3.3-.3.7,0,.9.2.2.4.2.6.2l6.5-1.1c.5,1.6,2.3,3.3,4.4,3.3s3.9-1.7,4.4-3.3l6.5,1.1c.2,0,.5,0,.6-.2.3-.3.2-.7,0-.9,0,0-.2-.1-.3-.2l-6.9-2,1.8-3.9c.1-.2.1-.4,0-.7-.2-.3-.6-.4-.9-.3-.1,0-.2.1-.3.3l-.9,1.2h-8ZM10.7,8.6l1,1.3c.7-.4,1.6-.6,2.6-.6s1.8.2,2.6.6l1-1.3h-7ZM16.7,12.6c0,.2-.2.8-.8,1.4-.5.5-1.2.8-1.8.8s-1.2-.3-1.8-.8c-.6-.6-.8-1.2-.8-1.4s0-.4.5-.7c.5-.3,1.2-.6,2-.6s1.6.3,2,.6c.5.3.5.6.5.7Z"/><path d="M23.4,15.2c-.3.5-.1,1.1.3,1.4.5.3,1.1.1,1.4-.3.3-.5.1-1.1-.3-1.4-.5-.3-1.1-.1-1.4.3Z"/><path d="M4.7,16.5c.5-.3.6-.9.3-1.4-.3-.5-.9-.6-1.4-.3-.5.3-.6.9-.3,1.4.3.5.9.6,1.4.3Z"/><path fill-rule="evenodd" d="M.1,5.3c0-.8.5-1.5,1.2-1.8l3.3-1.4c6.1-2.6,13-2.6,19.1,0l3.3,1.4c.7.3,1.2,1,1.2,1.8v14.7H.1V5.3ZM26.2,5.3v12.7H2.1V5.3l3.3-1.4c5.6-2.4,11.9-2.4,17.5,0l3.3,1.4Z"/></svg></div>
+  <h2 id="zustand" data-i18n="nichtGekoppeltKurz"></h2>
+  <p class="klein" id="zustandInfo"></p>
+  <p class="klein warnung" id="zustandFehler" hidden></p>
+</section>
+<main>
+  <label for="code" data-i18n="code"></label>
+  <input id="code" type="password" autocomplete="off" spellcheck="false" placeholder="HANGAR1-…">
+  <div class="knoepfe">
+    <button id="speichern" type="button" data-i18n="speichern"></button>
+    <button id="pruefen" type="button" class="zweit" data-i18n="pruefen"></button>
+    <button id="trennen" type="button" class="zweit" data-i18n="trennen"></button>
+  </div>
+  <p id="status" class="status" aria-live="polite"></p>
+  <label class="schalter"><span data-i18n="automatisch"></span> <input id="auto" type="checkbox"></label>
+  <label class="zeile"><span data-i18n="intervall"></span>
+    <select id="intervall">
+      <option value="1" data-i18n="intervall1h"></option>
+      <option value="6" data-i18n="intervall6h"></option>
+      <option value="24" data-i18n="intervall24h" selected></option>
+      <option value="168" data-i18n="intervall7t"></option>
+    </select>
+  </label>
+  <p class="klein" data-i18n="automatischDesc"></p>
+  <fieldset>
+    <legend data-i18n="ort"></legend>
+    <div class="seg">
+      <label><input type="radio" name="ort" value="icon" checked><span data-i18n="ortIcon"></span></label>
+      <label><input type="radio" name="ort" value="box"><span data-i18n="ortBox"></span></label>
+    </div>
+  </fieldset>
+  <p class="klein" data-i18n="ortDesc"></p>
+  <p class="klein" data-i18n="datenschutz"></p>
+</main>
+<footer><span>© 2026</span><span><a href="https://rjcncpt.de" target="_blank" rel="noopener noreferrer">rjcncpt.de</a> · <a href="https://github.com/rjcncpt" target="_blank" rel="noopener noreferrer">GitHub</a></span></footer>
+<script src="optionen.js"></script>
+</body>
+</html>

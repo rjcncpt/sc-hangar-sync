@@ -1,0 +1,63 @@
+/* Copyright (c) 2026 rjcncpt (https://rjcncpt.de) */
+/* Popup. Own stylesheet, no dependency. */
+:root { color-scheme: dark; }
+body { width: 360px; margin: 0; font: 13px/1.45 Roboto, "Segoe UI", sans-serif; background: #0a0e23; color: #fff; }
+header { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: #141c38; border-bottom: 1px solid #223060; }
+h1 { margin: 0; font: 600 17px/1.2 Rajdhani, "Segoe UI", sans-serif; letter-spacing: .5px; }
+main { padding: 12px 14px 14px; }
+p { margin: 0 0 8px; }
+label { display: block; margin-top: 12px; font-weight: 500; }
+input[type="password"], input[type="text"] { width: 100%; box-sizing: border-box; margin-top: 6px; padding: 8px 10px; font: 13px ui-monospace, monospace;
+    background: rgba(6, 9, 26, .6); color: inherit; border: 1px solid #121a37; border-radius: 6px; }
+input[type="password"]:focus, input[type="text"]:focus { background: rgba(11, 15, 36, .8); border-color: #4f8ef7; outline: none; }
+.knoepfe { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+button { height: 34px; padding: 0 14px; font: 500 13px Roboto, "Segoe UI", sans-serif; cursor: pointer; border: 0; border-radius: 10px;
+    background: #1e3fa8; color: #fff; transition: background-color .12s; }
+button:hover { background: #2855c8; }
+button.zweit { background: rgba(255, 255, 255, .08); }
+button.zweit:hover { background: rgba(255, 255, 255, .13); }
+button:focus-visible, input[type="checkbox"]:focus-visible { outline: 2px solid #4f8ef7; outline-offset: 2px; }
+.status { min-height: 1.5em; margin: 10px 0 0; color: #e8eeff; }
+.status.ok { color: #22c55e; }
+.status.fehler { color: #f87171; }
+.schalter { display: flex; gap: 11px; align-items: center; cursor: pointer; }
+.schalter span { flex: 1; }
+.schalter input { appearance: none; flex: none; position: relative; width: 36px; height: 19px; margin: 0; cursor: pointer;
+    background: rgba(6, 9, 26, .7); border: 1.5px solid #223060; border-radius: 10px; }
+.schalter input::after { content: ""; position: absolute; top: 1.5px; left: 2px; width: 13px; height: 13px; border-radius: 50%; background: #e8eeff; transition: transform .15s; }
+.schalter input:checked { background: #4f8ef7; border-color: #72a8ff; }
+.schalter input:checked::after { transform: translateX(16px); background: #fff; }
+.klein { margin-top: 8px; color: #b7c6ff; font-size: 11.5px; }
+fieldset { margin: 14px 0 0; padding: 0; border: 0; }
+legend { padding: 0; font-weight: 500; }
+a { color: #72a8ff; }
+svg { width: 28px; height: 20px; flex: none; fill: currentColor; }
+.held { padding: 14px 14px 10px; text-align: center; background: radial-gradient(circle at 50% 0, rgba(34, 197, 94, .15), transparent 70%); }
+.ring { width: 64px; height: 64px; margin: 0 auto 6px; display: grid; place-items: center; border: 2px solid #22c55e; border-radius: 50%; color: #22c55e; }
+.ring svg { width: 36px; height: 26px; }
+.held h2 { margin: 0; font: 600 20px/1.2 Rajdhani, "Segoe UI", sans-serif; }
+.held .klein { white-space: pre-line; margin: 4px 0 0; }
+.held.offen { background: none; }
+.held.offen .ring { border-color: #6b7a99; color: #6b7a99; }
+main { padding-top: 0; }
+.seg { display: flex; margin-top: 6px; padding: 3px; background: #06091a; border: 1px solid #223060; border-radius: 10px; }
+.seg label { position: relative; flex: 1; margin: 0; text-align: center; font-weight: 400; cursor: pointer; }
+.seg input { position: absolute; opacity: 0; }
+.seg span { display: block; padding: 5px 4px; border-radius: 7px; }
+.seg input:checked + span { background: #1e3fa8; }
+.seg input:focus-visible + span { outline: 2px solid #4f8ef7; }
+footer { display: flex; justify-content: space-between; padding: 8px 14px; border-top: 1px solid #223060; color: #b7c6ff; font-size: 11.5px; }
+/* Chrome shows at most 600px without a scroll bar. */
+.held { padding: 10px 14px 8px; }
+.ring { width: 48px; height: 48px; margin-bottom: 4px; }
+.ring svg { width: 30px; height: 21px; }
+.status:empty { min-height: 0; margin: 0; }
+main { padding-bottom: 6px; }
+label { margin-top: 10px; }
+.seg label { margin: 0; }
+fieldset { margin-top: 10px; }
+.zeile { display: flex; align-items: center; justify-content: space-between; gap: 11px; }
+select { padding: 4px 8px; font: 13px Roboto, "Segoe UI", sans-serif; background: #06091a; color: inherit; border: 1px solid #223060; border-radius: 6px; }
+select:focus-visible { outline: 2px solid #4f8ef7; outline-offset: 2px; }
+select:disabled { opacity: .5; }
+.held .warnung { color: #f87171; }

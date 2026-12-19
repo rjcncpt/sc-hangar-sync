@@ -1,0 +1,6 @@
+/* SC Hangar Sync - Copyright (c) 2026 rjcncpt (https://rjcncpt.de). MIT License, see LICENSE.
+   Phones: the box of "Star Citizen: Hangar Extension" is position:fixed and covers the pledges. */
+@media (max-width: 767px) {
+    .js-bulk-ui { position: static !important; }
+    .js-bulk-ui .value { text-align: center !important; }
+}
