@@ -21,6 +21,10 @@ The extension reads your own hangar on the RSI site
 (`robertsspaceindustries.com/account/pledges`) and sends it to a program on your computer (`127.0.0.1`).
 It is open source (MIT): any program can receive the hangar, the format is described in [`PROTOKOLL.md`](PROTOKOLL.md).
 
+<p align="center">
+  <img src="https://www.sc-deutsch-launcher.de/img/screenshots/hangar-sync.png" alt="SC Hangar Sync on the RSI page “My Hangar”">
+</p>
+
 ## Features
 
 - **Send hangar** – on the RSI page “My Hangar” a button appears bottom right, or (popup) docked below the box of
